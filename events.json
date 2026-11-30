@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "type": "starred",
+      "repository": "freeCodeCamp/freeCodeCamp",
+      "description": "Open-source curriculum and tools for learning to code.",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "language": "TypeScript",
+      "starredAt": "2026-01-18"
+    },
+    {
+      "type": "starred",
+      "repository": "sindresorhus/awesome",
+      "description": "A curated list of awesome things.",
+      "url": "https://github.com/sindresorhus/awesome",
+      "language": "Markdown",
+      "starredAt": "2025-11-02"
+    },
+    {
+      "type": "starred",
+      "repository": "vitejs/vite",
+      "description": "Next generation frontend tooling.",
+      "url": "https://github.com/vitejs/vite",
+      "language": "TypeScript",
+      "starredAt": "2025-07-14"
+    }
+  ]
+}
